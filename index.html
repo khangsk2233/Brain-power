@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>پاور آف مائینڈ — کتاب</title>
+<style>
+  :root{
+    --bg:#f5f5f5;
+    --card:#fff;
+    --text:#111;
+    --muted:#555;
+    --accent:#2b6cb0;
+    --btn-bg:#333;
+    --btn-color:#fff;
+  }
+  html,body{height:100%;margin:0;background:var(--bg);font-family: "Noto Nastaliq Urdu", "Noto Nastaliq", serif; color:var(--text);}
+  /* Splash */
+  #splash{
+    position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000;z-index:50;
+  }
+  #splash img{max-width:92%;width:700px;max-height:90vh;border-radius:12px;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+  /* Container */
+  .container{max-width:900px;margin:30px auto;padding:20px;background:var(--card);border-radius:10px;box-shadow:0 6px 30px rgba(12,12,12,.08);min-height:70vh;position:relative;}
+  /* Nav bar */
+  .nav-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px}
+  .nav-left, .nav-right{display:flex;gap:8px}
+  button.nav-btn{
+    background:var(--btn-bg);color:var(--btn-color);border:none;padding:10px 14px;border-radius:8px;font-size:16px;cursor:pointer;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+  }
+  button.nav-btn:disabled{opacity:.45;cursor:default}
+  .page-indicator{font-size:14px;color:var(--muted);align-self:center}
+  /* Page */
+  .page{display:none;opacity:0;transform:translateY(6px);transition:opacity .35s ease, transform .35s ease;}
+  .page.active{display:block;opacity:1;transform:none;}
+  h2{margin:6px 0 12px;font-size:26px}
+  h3{margin:8px 0 10px;font-size:20px}
+  p, ul{font-size:18px;line-height:1.9;color:var(--text)}
+  ul{padding-right:18px}
+  li{margin:6px 0}
+  /* Footer / small */
+  .footer-note{margin-top:18px;color:var(--muted);font-size:14px}
+  /* Responsive */
+  @media (max-width:640px){
+    .container{margin:12px;padding:14px}
+    h2{font-size:22px} p,ul{font-size:16px}
+    button.nav-btn{font-size:15px;padding:8px 12px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Splash (9 seconds) -->
+<div id="splash" role="img" aria-label="Intro image">
+  <img src="simg.jpg" alt="Intro image">
+</div>
+
+<div class="container" id="book">
+  <div class="nav-bar" aria-hidden="false">
+    <div class="nav-left">
+      <button class="nav-btn" id="prevBtn" onclick="prevPage()" aria-label="پچھلا صفحہ">◀ پچھلا</button>
+    </div>
+
+    <div class="page-indicator" id="pageIndicator">صفحہ 1 از 10</div>
+
+    <div class="nav-right">
+      <button class="nav-btn" id="nextBtn" onclick="nextPage()" aria-label="اگلا صفحہ">اگلا ▶</button>
+    </div>
+  </div>
+
+  <!-- PAGES -->
+  <div id="page1" class="page" role="article">
+    <h2>صفحہ 1</h2>
+    <div><strong>عنوان:</strong> پاور آف مائینڈ</div>
+    <div><strong>مصنف:</strong> عبدالرشید زاہد</div>
+
+    <h3>مقدمہ:</h3>
+    <p>
+      ہم سب اپنی زندگی میں کامیابی کی تلاش میں ہیں۔ ہم سب خوش، صحت مند اور ثروتمند بننا چاہتے ہیں۔
+      لیکن اکثر ہم اپنی ہی ذہنی رو کی وجہ سے اپنی کامیابی کی راہ میں رکاوٹ بن جاتے ہیں۔
+    </p>
+    <p>
+      اس کتاب میں، ہم آپ کو ذہن کی طاقت کے بارے میں بتائیں گے۔ ہم آپ کو سکھائیں گے کہ کیسے آپ اپنے ذہن کو کنٹرول کر سکتے ہیں اور اپنی زندگی کو بہتر بنا سکتے ہیں۔
+      ہم آپ کو دکھائیں گے کہ کیسے آپ اپنی سوچ کو مثبت بنا سکتے ہیں، اپنی عادتوں کو بہتر بنا سکتے ہیں، اور اپنی زندگی کے مقاصد کو حاصل کر سکتے ہیں۔
+      یہ کتاب آپ کے لیے ایک سفر کا آغاز ہے۔ ایک سفر جو آپ کو اپنی حقیقی صلاحیتوں سے آشنا کرے گا اور آپ کو اپنی زندگی کے مقاصد کو حاصل کرنے میں مدد کرے گا۔
+    </p>
+
+    <h3>فہرست:</h3>
+    <ul>
+      <li>مقدمہ</li>
+      <li>ذہن کی طاقت</li>
+      <li>مثبت سوچ</li>
+      <li>عادتوں کی طاقت</li>
+      <li>مقاصد کی طاقت</li>
+      <li>کامیابی کی راہ میں رکاوٹیں</li>
+      <li>ذہنی سکون</li>
+      <li>روحانی طاقت</li>
+      <li>خود کفالت</li>
+      <li>انضباط کی طاقت</li>
+      <li>حوصلے کی طاقت</li>
+      <li>استقامت کی طاقت</li>
+      <li>کامیابی کی طاقت</li>
+    </ul>
+  </div>
+
+  <div id="page2" class="page" role="article">
+    <h2>صفحہ 2</h2>
+    <h3>ذہن کی طاقت</h3>
+    <p>
+      ذہن ایک طاقتور آلہ ہے جو ہماری زندگی کو شکل دیتا ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو کنٹرول کرتا ہے۔
+      اگر ہم اپنے ذہن کو کنٹرول کر سکتے ہیں، تو ہم اپنی زندگی کو بہتر بنا سکتے ہیں۔
+    </p>
+    <p>
+      ذہن کی طاقت کو سمجھنے کے لیے، ہم کو پہلے ذہن کے بارے میں کچھ بنیادی باتیں سمجھنی ہوں گی۔ ذہن تین حصوں میں تقسیم ہوتا ہے:
+    </p>
+    <p><strong>1. آگاہ ذہن (Conscious Mind):</strong> یہ ذہن کا وہ حصہ ہے جو ہماری آگاہی میں ہوتا ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو کنٹرول کرتا ہے۔</p>
+    <p><strong>2. لا آگاہ ذہن (Subconscious Mind):</strong> یہ ذہن کا وہ حصہ ہے جو ہماری آگاہی سے باہر ہوتا ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتا ہے، لیکن ہم اس کو آگاہی سے نہیں جان سکتے۔</p>
+    <p><strong>3. فوق العادہ ذہن (Superconscious Mind):</strong> یہ ذہن کا وہ حصہ ہے جو ہماری آگاہی سے باہر ہوتا ہے اور ہمارے روحانی وجود سے جڑا ہوتا ہے۔</p>
+
+    <h3>ذہن کی طاقت کے فوائد:</h3>
+    <ul>
+      <li>مثبت سوچ</li>
+      <li>عادتوں کی تبدیلی</li>
+      <li>مقاصد کی حصولی</li>
+      <li>ذہنی سکون</li>
+      <li>روحانی طاقت</li>
+      <li>خود کفالت</li>
+      <li>انضباط</li>
+      <li>حوصلی</li>
+      <li>استقامت</li>
+      <li>کامیابی</li>
+    </ul>
+  </div>
+
+  <div id="page3" class="page" role="article">
+    <h2>صفحہ 3</h2>
+    <h3>مثبت سوچ کی طاقت</h3>
+    <p>
+      مثبت سوچ ایک طاقتور آلہ ہے جو ہماری زندگی کو بہتر بنا سکتا ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتا ہے اور ہمیں کامیابی کی راہ پر گامزن کرتا ہے۔
+    </p>
+    <h3>مثبت سوچ کے فوائد:</h3>
+    <ul>
+      <li><b>ذہنی سکون:</b> مثبت سوچ ہمیں ذہنی سکون دیتی ہے اور ہمیں تناؤ سے بچاتی ہے۔</li>
+      <li><b>اعتماد:</b> مثبت سوچ ہمارے اعتماد کو بڑھاتی ہے اور ہمیں اپنی صلاحیتوں پر یقین کرنے میں مدد کرتی ہے۔</li>
+      <li><b>کامیابی:</b> مثبت سوچ ہمیں کامیابی کی راہ پر گامزن کرتی ہے اور ہمیں اپنے مقاصد کو حاصل کرنے میں مدد کرتی ہے۔</li>
+      <li><b>خوشی:</b> مثبت سوچ ہمیں خوش رکھتی ہے اور ہمارے زندگی کو معنی دیتی ہے۔</li>
+    </ul>
+    <h3>مثبت سوچ کی خصوصیات:</h3>
+    <ul>
+      <li>امید</li>
+      <li>اعتماد</li>
+      <li>خود اعتمادی</li>
+      <li>مقصد</li>
+    </ul>
+    <h3>مثبت سوچ کی تکنیکیں:</h3>
+    <ul>
+      <li>مثبت افکار</li>
+      <li>مثبت خود کلامی</li>
+      <li>مثبت تصور</li>
+      <li>مثبت عمل</li>
+    </ul>
+  </div>
+
+  <div id="page4" class="page" role="article">
+    <h2>صفحہ 4</h2>
+    <h3>عادتوں کی طاقت</h3>
+    <p>
+      عادتیں ایک طاقتور آلہ ہیں جو ہماری زندگی کو بہتر بنا سکتی ہیں۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتی ہیں اور ہمیں کامیابی کی راہ پر گامزن کرتی ہیں۔
+    </p>
+    <h3>عادتوں کے فوائد:</h3>
+    <ul>
+      <li><b>ذہنی سکون:</b> عادتیں ہمیں ذہنی سکون دیتی ہیں اور ہمیں تناؤ سے بچاتی ہیں۔</li>
+      <li><b>اعتماد:</b> عادتیں ہمارے اعتماد کو بڑھاتی ہیں اور ہمیں اپنی صلاحیتوں پر یقین کرنے میں مدد کرتی ہیں۔</li>
+      <li><b>کامیابی:</b> عادتیں ہمیں کامیابی کی راہ پر گامزن کرتی ہیں اور ہمیں اپنے مقاصد کو حاصل کرنے میں مدد کرتی ہیں۔</li>
+      <li><b>خوشی:</b> عادتیں ہمیں خوش رکھتی ہیں اور ہماری زندگی کو معنی دیتی ہیں۔</li>
+    </ul>
+    <h3>عادتوں کی خصوصیات:</h3>
+    <ul>
+      <li><b>تکرار:</b> عادتیں تکرار سے بنتی ہیں اور ہمیں ایک خاص عمل کو بار بار کرنے کی عادت پڑ جاتی ہے۔</li>
+      <li><b>آسان:</b> عادتیں آسان ہوتی ہیں اور ہمیں ایک خاص عمل کو آسانی سے کرنے کی عادت پڑ جاتی ہے۔</li>
+      <li><b>خودکار:</b> عادتیں خودکار ہوتی ہیں اور ہمیں ایک خاص عمل کو خودکار طریقے سے کرنے کی عادت پڑ جاتی ہے۔</li>
+      <li><b>متاثر کن:</b> عادتیں متاثر کن ہوتی ہیں اور ہمیں ایک خاص عمل کو متاثر کرنے کی عادت پڑ جاتی ہے۔</li>
+    </ul>
+    <h3>عادتوں کی تکنیکیں:</h3>
+    <ul>
+      <li>مثبت عادتوں کو اپنائیں اور منفی عادتوں کو دور کریں۔</li>
+      <li>عادتوں کو تبدیل کریں اور انہیں مثبت بنائیں۔</li>
+      <li>عادتوں کو برقرار رکھیں اور انہیں مستحکم بنائیں۔</li>
+      <li>عادتوں کو بہتر بنائیں اور انہیں زیادہ موثر بنائیں۔</li>
+    </ul>
+  </div>
+
+  <div id="page5" class="page" role="article">
+    <h2>صفحہ 5</h2>
+    <h3>مقاصد کی طاقت</h3>
+    <p>
+      مقاصد ایک طاقتور آلہ ہیں جو ہماری زندگی کو بہتر بنا سکتے ہیں۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتے ہیں اور ہمیں کامیابی کی راہ پر گامزن کرتے ہیں۔
+    </p>
+    <h3>مقاصد کے فوائد:</h3>
+    <ul>
+      <li><b>ذہنی سکون:</b> مقاصد ہمیں ذہنی سکون دیتے ہیں اور ہمیں تناؤ سے بچاتے ہیں۔</li>
+      <li><b>اعتماد:</b> مقاصد ہمارے اعتماد کو بڑھاتے ہیں اور ہمیں اپنی صلاحیتوں پر یقین دلاتے ہیں۔</li>
+      <li><b>کامیابی:</b> مقاصد ہمیں کامیابی کی راہ پر لے جاتے ہیں اور حصول میں مدد کرتے ہیں۔</li>
+      <li><b>خوشی:</b> مقاصد ہمیں خوش رکھتے ہیں اور زندگی کو مقصد دیتے ہیں۔</li>
+    </ul>
+    <h3>مقاصد کی خصوصیات:</h3>
+    <ul>
+      <li><b>واضح:</b> مقاصد واضح ہوتے ہیں اور راستہ بتاتے ہیں۔</li>
+      <li><b>قابلِ حصول:</b> مقاصد حقیقت پسندانہ اور قابلِ عمل ہوتے ہیں۔</li>
+      <li><b>متعلق:</b> مقاصد ہماری زندگی اور حالات کے مطابق ہوتے ہیں۔</li>
+      <li><b>مثبت:</b> مقاصد مثبت سوچ اور عمل کی طرف لے جاتے ہیں۔</li>
+    </ul>
+    <h3>مقاصد کی تکنیکیں:</h3>
+    <ul>
+      <li>مقاصد کو واضح کریں اور انہیں لکھیں۔</li>
+      <li>مقاصد کو سامنے رکھیں اور انہیں باقاعدگی سے دیکھیں۔</li>
+      <li>مقاصد کا تصور کریں اور اس پر عمل کریں۔</li>
+      <li>مقاصد کو حاصل کرنے کے لئے مستقل اقدامات کریں۔</li>
+    </ul>
+  </div>
+
+  <div id="page6" class="page" role="article">
+    <h2>صفحہ 6</h2>
+    <h3>کامیابی کی راہ میں رکاوٹیں</h3>
+    <p>
+      کامیابی کی راہ میں رکاوٹیں ایک عام بات ہے۔ ہر کوئی اپنے مقاصد کو حاصل کرنے کی کوشش کرتے ہوئے رکاوٹوں کا سامنا کرتا ہے۔ لیکن یہ رکاوٹیں ہمیں کامیابی سے روک نہیں سکتیں اگر ہم انہیں صحیح طریقے سے حل کریں۔
+    </p>
+    <h3>رکاوٹوں کی اقسام:</h3>
+    <ul>
+      <li><b>ذہنی رکاوٹیں:</b> ہمارے خیالات اور جذبات سے پیدا ہونے والی رکاوٹیں۔</li>
+      <li><b>جسمانی رکاوٹیں:</b> جسمانی حالت یا صحت سے متعلق رکاوٹیں۔</li>
+      <li><b>ماحولیاتی رکاوٹیں:</b> ماحول یا حالات سے پیدا ہونے والی رکاوٹیں۔</li>
+    </ul>
+    <h3>حل کی تکنیکیں:</h3>
+    <ul>
+      <li>ذہنی رکاوٹوں کو مثبت سوچ سے بدلیں۔</li>
+      <li>جسمانی حالت بہتر کریں—نیند، ورزش، غذا کا خیال رکھیں۔</li>
+      <li>ماحول کو بہتر بنائیں یا مدد لینے کی کوشش کریں۔</li>
+      <li>رکاوٹوں کو مواقع سمجھیں اور سیکھیں۔</li>
+    </ul>
+  </div>
+
+  <div id="page7" class="page" role="article">
+    <h2>صفحہ 7</h2>
+    <h3>ذہنی سکون کی طاقت</h3>
+    <p>
+      ذہنی سکون ایک طاقتور آلہ ہے جو ہماری زندگی کو بہتر بنا سکتا ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتا ہے اور ہمیں کامیابی کی راہ پر گامزن کرتا ہے۔
+    </p>
+    <h3>ذہنی سکون کے فوائد:</h3>
+    <ul>
+      <li><b>کامیابی:</b> ذہنی سکون ہمیں کامیابی کی راہ پر گامزن کرتا ہے۔</li>
+      <li><b>اعتماد:</b> ذہنی سکون ہمارے اندر خود اعتمادی بڑھاتا ہے۔</li>
+      <li><b>خوشی:</b> ذہنی سکون ہمیں خوش اور مطمئن رکھتا ہے۔</li>
+      <li><b>ذہنی صحت:</b> ذہنی سکون ذہنی صحت کو بہتر بناتا ہے۔</li>
+    </ul>
+    <h3>تکنیکیں:</h3>
+    <ul>
+      <li>مدیتیشن</li>
+      <li>یوگا</li>
+      <li>پڑھنا</li>
+      <li>تخلیق</li>
+    </ul>
+    <h3>رکاوٹیں:</h3>
+    <ul>
+      <li>تناؤ</li>
+      <li>غم</li>
+      <li>خوف</li>
+      <li>غصہ</li>
+    </ul>
+  </div>
+
+  <div id="page8" class="page" role="article">
+    <h2>صفحہ 8</h2>
+    <h3>روحانی طاقت</h3>
+    <p>
+      روحانی طاقت ایک طاقتور آلہ ہے جو ہماری زندگی کو بہتر بنا سکتی ہے۔ یہ ہمارے خیالات، جذبات، اور زندگی کے فیصلوں کو مثبت سمت دیتی ہے اور ہمیں کامیابی کی راہ پر گامزن کرتی ہے۔
+    </p>
+    <h3>فوائد:</h3>
+    <ul>
+      <li>کامیابی</li>
+      <li>اعتماد</li>
+      <li>خوشی</li>
+      <li>ذہنی سکون</li>
+    </ul>
+    <h3>تکنیکیں:</h3>
+    <ul>
+      <li>دعا</li>
+      <li>مدیتیشن</li>
+      <li>یوگا</li>
+      <li>پڑھنا</li>
+    </ul>
+    <h3>رکاوٹیں:</h3>
+    <ul>
+      <li>تناؤ</li>
+      <li>غم</li>
+      <li>خوف</li>
+      <li>غصہ</li>
+    </ul>
+  </div>
+
+  <div id="page9" class="page" role="article">
+    <h2>صفحہ 9</h2>
+    <h3>خود کفالت کی طاقت</h3>
+    <p>
+      خود کفالت ایک طاقتور آلہ ہے جو ہماری زندگی کو بہتر بنا سکتی ہے۔ یہ ہمارے خیالات، جذبات، اور اعمال کو متاثر کرتی ہے اور ہمیں کامیابی کی راہ پر گامزن کرتی ہے۔
+    </p>
+    <h3>فوائد:</h3>
+    <ul>
+      <li>کامیابی</li>
+      <li>اعتماد</li>
+      <li>خوشی</li>
+      <li>ذہنی سکون</li>
+    </ul>
+    <h3>تکنیکیں:</h3>
+    <ul>
+      <li>خود شناسی</li>
+      <li>خود اعتمادی</li>
+      <li>خود کنٹرول</li>
+      <li>خود ترقی</li>
+    </ul>
+    <h3>رکاوٹیں:</h3>
+    <ul>
+      <li>خود شک</li>
+      <li>خود تنقید</li>
+      <li>خود ترسی</li>
+      <li>خود غفلت</li>
+    </ul>
+  </div>
+
+  <div id="page10" class="page" role="article">
+    <h2>صفحہ 10</h2>
+    <h3>کامیابی کی راہ</h3>
+    <p>
+      کامیابی ایک سفر ہے، نہ کہ منزل۔ یہ ایک ایسا سفر ہے جو ہماری زندگی کو بہتر بناتا ہے اور ہمیں اپنے مقاصد کو حاصل کرنے میں مدد کرتا ہے۔
+    </p>
+    <h3>کچھ اصول:</h3>
+    <ul>
+      <li>اپنے مقاصد کو واضح کریں</li>
+      <li>اپنے مقاصد کے لیے محنت کریں</li>
+      <li>اپنے آپ پر یقین رکھیں</li>
+      <li>اپنے آپ کو حوصلہ دیں</li>
+    </ul>
+    <h3>رکاوٹیں:</h3>
+    <ul>
+      <li>خوف</li>
+      <li>شک</li>
+      <li>تناؤ</li>
+      <li>غصہ</li>
+    </ul>
+    <p class="footer-note">امید ہے کہ آپ کو یہ کتاب پسند آئی ہوگی۔ آئیے، ہم اپنی زندگی کو بہتر بنانے کے لیے کام کریں اور کامیابی کی راہ پر گامزن ہوں!</p>
+  </div>
+
+</div>
+
+<script>
+  // Pages setup
+  const totalPages = 10;
+  let currentPage = 1;
+  const splash = document.getElementById('splash');
+  const pageIndicator = document.getElementById('pageIndicator');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  function showPage(n){
+    // bounds
+    if(n < 1) n = 1;
+    if(n > totalPages) n = totalPages;
+    currentPage = n;
+    for(let i=1;i<=totalPages;i++){
+      const el = document.getElementById('page'+i);
+      if(!el) continue;
+      if(i === n){
+        el.classList.add('active');
+      } else {
+        el.classList.remove('active');
+      }
+    }
+    pageIndicator.textContent = `صفحہ ${currentPage} از ${totalPages}`;
+    prevBtn.disabled = (currentPage === 1);
+    nextBtn.disabled = (currentPage === totalPages);
+    // move focus for accessibility
+    const heading = document.querySelector('#page'+currentPage+' h2');
+    if(heading) heading.focus?.();
+  }
+
+  function nextPage(){
+    if(currentPage < totalPages) showPage(currentPage+1);
+  }
+  function prevPage(){
+    if(currentPage > 1) showPage(currentPage-1);
+  }
+
+  // Keyboard navigation
+  document.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight') nextPage();
+    if(e.key === 'ArrowLeft') prevPage();
+  });
+
+  // Show splash for 9 seconds then reveal page 1
+  setTimeout(() => {
+    if(splash) splash.style.display = 'none';
+    showPage(1);
+  }, 9000);
+
+  // In case image fails to load or user wants quicker access, allow click to skip splash
+  if(splash){
+    splash.addEventListener('click', ()=>{
+      splash.style.display = 'none';
+      showPage(1);
+    });
+  }
+
+  // On load hide all pages initially
+  document.addEventListener('DOMContentLoaded', ()=>{
+    for(let i=1;i<=totalPages;i++){
+      const el = document.getElementById('page'+i);
+      if(el) el.classList.remove('active');
+    }
+    // Note: page will be shown after splash timeout. If splash image missing, user can click to continue.
+  });
+</script>
+
+</body>
+</html>
